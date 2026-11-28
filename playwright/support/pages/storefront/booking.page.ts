@@ -1,6 +1,18 @@
 import { Page, Locator } from '@playwright/test'
 
-import { Payment } from '../../types'
+export interface PassengerInput {
+    seat: string
+    fullName: string
+    passport: string
+}
+
+export interface PaymentInput {
+    email: string
+    cardName: string
+    cardNumber: string
+    expiry: string
+    cvv: string
+}
 
 export class BookingPage {
     readonly page: Page
@@ -11,16 +23,15 @@ export class BookingPage {
     readonly fullNameInput: Locator
     readonly passportInput: Locator
     readonly paymentTitle: Locator
-    readonly alert: Locator
-    readonly contactEmailInput: Locator
+    readonly emailInput: Locator
     readonly cardNameInput: Locator
     readonly cardNumberInput: Locator
     readonly expiryInput: Locator
     readonly cvvInput: Locator
-    readonly confirmationTitle: Locator
     readonly reservationCode: Locator
-    readonly tickets: Locator
-    readonly paymentResult: Locator
+    readonly reservationTickets: Locator
+    readonly simulationNotice: Locator
+    readonly alert: Locator
 
     constructor(page: Page) {
         this.page = page
@@ -31,16 +42,18 @@ export class BookingPage {
         this.fullNameInput = page.getByRole('textbox', { name: 'Nome completo' })
         this.passportInput = page.getByRole('textbox', { name: 'Passaporte' })
         this.paymentTitle = page.getByRole('heading', { name: 'Pagamento' })
-        this.alert = page.getByRole('alert')
-        this.contactEmailInput = page.getByRole('textbox', { name: 'E-mail de contato' })
+        this.emailInput = page.getByRole('textbox', { name: 'E-mail de contato' })
         this.cardNameInput = page.getByRole('textbox', { name: 'Nome no cartão' })
         this.cardNumberInput = page.getByRole('textbox', { name: 'Número do cartão' })
         this.expiryInput = page.getByRole('textbox', { name: 'Validade' })
         this.cvvInput = page.getByRole('textbox', { name: 'CVV' })
-        this.confirmationTitle = page.getByRole('heading', { name: 'Sua reserva está confirmada.' })
         this.reservationCode = page.getByTestId('reservation-code')
-        this.tickets = page.getByTestId('reservation-ticket')
-        this.paymentResult = page.getByRole('paragraph').filter({ hasText: 'Pagamento aprovado.' })
+        this.reservationTickets = page.getByTestId('reservation-ticket')
+        this.simulationNotice = page
+            .getByTestId('reservation-confirmation')
+            .getByRole('paragraph')
+            .filter({ hasText: 'nenhuma cobrança foi feita' })
+        this.alert = page.getByRole('alert')
     }
 
     async go(missionId: string) {
@@ -71,16 +84,19 @@ export class BookingPage {
         await this.page.getByRole('button', { name: 'Ir para pagamento' }).click()
     }
 
-    async submitPassengers(passengers: { fullName: string, passport: string }[]) {
-        for (const [index, passenger] of passengers.entries()) {
-            await this.fullNameInput.nth(index).fill(passenger.fullName)
-            await this.passportInput.nth(index).fill(passenger.passport)
+    async submitPassengers(passengers: PassengerInput[]) {
+        for (const passenger of passengers) {
+            const card = this.page
+                .getByTestId('passenger-card')
+                .filter({ hasText: `Assento ${passenger.seat}` })
+            await card.getByRole('textbox', { name: 'Nome completo' }).fill(passenger.fullName)
+            await card.getByRole('textbox', { name: 'Passaporte' }).fill(passenger.passport)
         }
         await this.page.getByRole('button', { name: 'Ir para pagamento' }).click()
     }
 
-    async submitPayment(payment: Payment) {
-        await this.contactEmailInput.fill(payment.contactEmail)
+    async submitPayment(payment: PaymentInput) {
+        await this.emailInput.fill(payment.email)
         await this.cardNameInput.fill(payment.cardName)
         await this.cardNumberInput.fill(payment.cardNumber)
         await this.expiryInput.fill(payment.expiry)

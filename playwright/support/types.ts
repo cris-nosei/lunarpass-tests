@@ -30,14 +30,6 @@ export interface Reservation {
   createdAt?: string
 }
 
-export interface Payment {
-  contactEmail: string,
-  cardName: string,
-  cardNumber: string,
-  expiry: string,
-  cvv: string
-}
-
 export interface Ticket {
   id?: string,
   reservationId: string,

@@ -151,16 +151,16 @@ Permitir que viajantes busquem missões espaciais, escolham seus assentos na cab
 ### Cenário: Emissão de tickets com sucesso após pagamento aprovado
 
 **Dado** que estou na etapa de pagamento com os dados dos passageiros preenchidos corretamente  
-**Quando** eu submeto um pagamento com um cartão de crédito válido  
+**Quando** eu submeto um pagamento com um cartão de crédito válido
 **Então** minha reserva é confirmada com um código de seis caracteres  
-**E** é emitida uma passagem para cada passageiro associado aos assentos  
+**E** é emitida uma passagem para cada passageiro associado aos assentos
 
 ### Cenário: Manter dados na tela quando o pagamento é recusado
 
 **Dado** que estou na etapa de pagamento com os dados dos passageiros preenchidos corretamente  
-**Quando** eu submeto o pagamento utilizando um cartão sem saldo ou incorreto  
-**Então** o pagamento não é aprovado  
-**E** eu permaneço na tela de pagamento com meus dados preservados para corrigir o erro
+**Quando** eu submeto o pagamento utilizando um cartão sem saldo ou incorreto
+**Então** o pagamento não é aprovado
+**E** eu permaneço na tela de pagamento com meus dados preservados para corrigir o problema
 
 ### Cenário: Bloqueio da reserva por concorrência de assentos no momento do processamento
 
