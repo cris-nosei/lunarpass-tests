@@ -7,6 +7,9 @@ export class BookingPage {
     readonly totalPrice: Locator
     readonly passengersTitle: Locator
     readonly seatSelectionError: Locator
+    readonly passengerNameInput: Locator
+    readonly passengerPassportInput: Locator
+    readonly paymentTitle: Locator
 
     constructor(page: Page) {
         this.page = page
@@ -17,6 +20,9 @@ export class BookingPage {
         this.totalPrice = page.getByTestId('summary-total-price')
         this.passengersTitle = page.getByRole('heading', { name: 'Cadastre os passageiros' })
         this.seatSelectionError = page.getByRole('alert')
+        this.passengerNameInput = page.getByRole('textbox', { name: 'Nome completo' })
+        this.passengerPassportInput = page.getByRole('textbox', { name: 'Passaporte' })
+        this.paymentTitle = page.getByRole('heading', { name: 'Pagamento', level: 2 })
     }
 
     async go(missionId: string) {
@@ -39,5 +45,14 @@ export class BookingPage {
 
     async continue() {
         await this.continueButton.click()
+    }
+
+    async fillPassenger(fullName: string, passport: string) {
+        await this.passengerNameInput.fill(fullName)
+        await this.passengerPassportInput.fill(passport)
+    }
+
+    async goToPayment() {
+        await this.page.getByRole('button', { name: 'Ir para pagamento' }).click()
     }
 }
