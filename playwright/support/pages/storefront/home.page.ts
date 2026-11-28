@@ -1,30 +1,23 @@
 import { Page, Locator } from '@playwright/test'
 
 export class HomePage {
-  readonly page: Page
-  readonly slogan: Locator
-  readonly searchButton: Locator
+    readonly page: Page
+    readonly slogan: Locator
 
-  constructor(page: Page) {
-    this.page = page
-    this.slogan = page.getByRole('heading', { name: 'Sua viagem para a Lua começa aqui.' })
-    this.searchButton = page.getByRole('button', { name: 'Buscar missões' })
-  }
+    constructor(page: Page) {
+        this.page = page
+        this.slogan = page.getByRole('heading', { name: 'Sua viagem para a Lua começa aqui.' })
+    }
 
-  async go() {
-    await this.page.goto('/')
-  }
+    async go() {
+        await this.page.goto('http://localhost:3000/')
+    }
 
-  baseCheckbox(baseName: string) {
-    return this.page.getByRole('checkbox', { name: baseName })
-  }
+    async selectBase(baseName: string) {
+        await this.page.getByRole('checkbox', { name: baseName }).check()
+    }
 
-  async selectBase(baseName: string) {
-    await this.baseCheckbox(baseName).check()
-  }
-
-  async search() {
-    await this.searchButton.click()
-    await this.page.waitForURL(/\/missions/)
-  }
+    async searchMissions() {
+        await this.page.getByRole('button', { name: 'Buscar missões' }).click()
+    }
 }
