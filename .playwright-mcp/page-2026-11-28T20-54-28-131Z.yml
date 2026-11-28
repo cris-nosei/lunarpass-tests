@@ -1,0 +1,78 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Lunar Pass" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e8]:
+          - link "Missões" [ref=e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=e10] [cursor=pointer]:
+            - /url: /#bases
+    - heading "Reserva — Base Lunar Alpha" [level=1] [ref=e11]
+    - link "Voltar às missões" [ref=e13] [cursor=pointer]:
+      - /url: /missions
+    - generic [ref=e16]:
+      - main [ref=e17]:
+        - list [ref=e18]:
+          - listitem [ref=e20]:
+            - generic [ref=e22]: Assentos
+          - listitem [ref=e23]:
+            - generic [ref=e24]: "2"
+            - generic [ref=e25]: Passageiros
+          - listitem [ref=e26]:
+            - generic [ref=e27]: "3"
+            - generic [ref=e28]: Pagamento
+          - listitem [ref=e29]:
+            - generic [ref=e30]: "4"
+            - generic [ref=e31]: Confirmação
+        - generic [ref=e121]:
+          - paragraph [ref=e122]: Etapa 02
+          - heading "Cadastre os passageiros" [level=2] [ref=e123]
+          - paragraph [ref=e124]: Um passageiro por assento selecionado (1).
+          - generic [ref=e126]:
+            - generic [ref=e128]:
+              - paragraph [ref=e129]: Passageiro 1
+              - paragraph [ref=e130]: Assento A1
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133] [cursor=pointer]: Nome completo
+                - textbox "Nome completo" [active] [invalid] [ref=e135]:
+                  - /placeholder: Como consta no documento
+                  - text: Al
+                - alert [ref=e145]: O nome deve ter pelo menos 3 caracteres
+              - generic [ref=e136]:
+                - generic [ref=e137] [cursor=pointer]: Passaporte
+                - textbox "Passaporte" [ref=e139]:
+                  - /placeholder: Número do passaporte
+                  - text: ab1234567890123
+          - generic [ref=e140]:
+            - button "Voltar" [ref=e141] [cursor=pointer]
+            - button "Ir para pagamento" [ref=e142] [cursor=pointer]
+      - complementary [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - img "Base Lunar Alpha" [ref=e92]
+            - generic [ref=e94]:
+              - paragraph [ref=e95]: LP-0127A · Starship
+              - paragraph [ref=e96]: Base Lunar Alpha
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - term [ref=e99]: Ida
+              - definition [ref=e100]: 10 de jan. de 2027
+            - generic [ref=e101]:
+              - term [ref=e102]: Retorno
+              - definition [ref=e103]: 17 de jan. de 2027
+            - generic [ref=e104]:
+              - term [ref=e105]: Estadia
+              - definition [ref=e106]: 7 dias
+            - generic [ref=e107]:
+              - term [ref=e108]: Assentos
+              - definition [ref=e109]: A1
+            - generic [ref=e110]:
+              - term [ref=e111]: Valor unitário
+              - definition [ref=e112]: USD 1,000.00
+          - generic [ref=e113]:
+            - generic [ref=e114]: Total
+            - generic [ref=e115]: USD 1,000.00
+  - region "Notifications alt+T"

@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Lunar Pass" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e8]:
+          - link "Missões" [ref=e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=e10] [cursor=pointer]:
+            - /url: /#bases
+    - heading "Reserva — Base Lunar Alpha" [level=1] [ref=e11]
+    - link "Voltar às missões" [ref=e13] [cursor=pointer]:
+      - /url: /missions
+    - generic [ref=e16]:
+      - main [ref=e17]:
+        - list [ref=e18]:
+          - listitem [ref=e20]:
+            - generic [ref=e21]: "1"
+            - generic [ref=e22]: Assentos
+          - listitem [ref=e23]:
+            - generic [ref=e24]: "2"
+            - generic [ref=e25]: Passageiros
+          - listitem [ref=e26]:
+            - generic [ref=e27]: "3"
+            - generic [ref=e28]: Pagamento
+          - listitem [ref=e29]:
+            - generic [ref=e30]: "4"
+            - generic [ref=e31]: Confirmação
+        - generic [ref=e32]:
+          - paragraph [ref=e33]: Etapa 01
+          - heading "Escolha seus assentos" [level=2] [ref=e34]
+          - paragraph [ref=e35]: Cada foguete leva no máximo 4 passageiros. Passe o mouse (ou foque) num assento para ver a vista e o preço.
+          - paragraph [ref=e36]: Nenhum assento selecionado.
+          - generic [ref=e37]:
+            - generic [ref=e39]:
+              - paragraph [ref=e40]: Frente · Viewport
+              - group "Mapa de assentos da cabine" [ref=e41]:
+                - generic [aria-hidden] [ref=e50]: A
+                - generic [aria-hidden] [ref=e51]: B
+                - button "Assento A1, Disponível, Vista para a Terra, USD 1,000.00" [ref=e53] [cursor=pointer]: A1
+                - button "Assento A2, Disponível, Vista para a Terra, USD 1,000.00" [ref=e56] [cursor=pointer]: A2
+                - button "Assento B1, Disponível, Vista para a Lua, USD 1,000.00" [ref=e59] [cursor=pointer]: B1
+                - button "Assento B2, Disponível, Vista para a Lua, USD 1,000.00" [ref=e62] [cursor=pointer]: B2
+              - paragraph [ref=e64]: Fundo · Airlock
+            - generic [ref=e65]:
+              - generic [ref=e66]:
+                - paragraph [ref=e67]: Legenda
+                - list [ref=e68]:
+                  - listitem [ref=e69]:
+                    - generic [ref=e71]: Disponível
+                  - listitem [ref=e72]:
+                    - generic [ref=e74]: Selecionado
+                  - listitem [ref=e75]:
+                    - generic [ref=e80]: Ocupado
+              - generic [ref=e81]:
+                - paragraph [ref=e82]: Assentos selecionados
+                - paragraph [ref=e83]: Nenhum assento escolhido
+                - paragraph [ref=e84]: 0 de 4
+          - button "Continuar" [disabled] [ref=e86]
+      - complementary [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - img "Base Lunar Alpha" [ref=e92]
+            - generic [ref=e94]:
+              - paragraph [ref=e95]: LP-0127A · Starship
+              - paragraph [ref=e96]: Base Lunar Alpha
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - term [ref=e99]: Ida
+              - definition [ref=e100]: 10 de jan. de 2027
+            - generic [ref=e101]:
+              - term [ref=e102]: Retorno
+              - definition [ref=e103]: 17 de jan. de 2027
+            - generic [ref=e104]:
+              - term [ref=e105]: Estadia
+              - definition [ref=e106]: 7 dias
+            - generic [ref=e107]:
+              - term [ref=e108]: Assentos
+              - definition [ref=e109]: —
+            - generic [ref=e110]:
+              - term [ref=e111]: Valor unitário
+              - definition [ref=e112]: USD 1,000.00
+          - generic [ref=e113]:
+            - generic [ref=e114]: Total
+            - generic [ref=e115]: USD 0.00
+  - region "Notifications alt+T"
