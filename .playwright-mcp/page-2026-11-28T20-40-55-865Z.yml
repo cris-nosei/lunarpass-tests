@@ -1,0 +1,115 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link "Lunar Pass" [ref=f1e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=f1e8]:
+          - link "Missões" [ref=f1e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=f1e10] [cursor=pointer]:
+            - /url: /#bases
+    - heading "Reserva — Base Lunar Alpha" [level=1] [ref=f1e11]
+    - link "Voltar às missões" [ref=f1e13] [cursor=pointer]:
+      - /url: /missions
+    - generic [ref=f1e16]:
+      - main [ref=f1e17]:
+        - list [ref=f1e18]:
+          - listitem [ref=f1e20]:
+            - generic [ref=f1e22]: Assentos
+          - listitem [ref=f1e23]:
+            - generic [ref=f1e24]: "2"
+            - generic [ref=f1e25]: Passageiros
+          - listitem [ref=f1e26]:
+            - generic [ref=f1e27]: "3"
+            - generic [ref=f1e28]: Pagamento
+          - listitem [ref=f1e29]:
+            - generic [ref=f1e30]: "4"
+            - generic [ref=f1e31]: Confirmação
+        - generic [ref=f1e127]:
+          - paragraph [ref=f1e128]: Etapa 02
+          - heading "Cadastre os passageiros" [level=2] [ref=f1e129]
+          - paragraph [ref=f1e130]: Um passageiro por assento selecionado (4).
+          - generic [ref=f1e131]:
+            - generic [ref=f1e132]:
+              - generic [ref=f1e134]:
+                - paragraph [ref=f1e135]: Passageiro 1
+                - paragraph [ref=f1e136]: Assento A1
+              - generic [ref=f1e137]:
+                - generic [ref=f1e138]:
+                  - generic [ref=f1e139] [cursor=pointer]: Nome completo
+                  - textbox "Nome completo" [ref=f1e141]:
+                    - /placeholder: Como consta no documento
+                - generic [ref=f1e142]:
+                  - generic [ref=f1e143] [cursor=pointer]: Passaporte
+                  - textbox "Passaporte" [ref=f1e145]:
+                    - /placeholder: Número do passaporte
+            - generic [ref=f1e146]:
+              - generic [ref=f1e148]:
+                - paragraph [ref=f1e149]: Passageiro 2
+                - paragraph [ref=f1e150]: Assento A2
+              - generic [ref=f1e151]:
+                - generic [ref=f1e152]:
+                  - generic [ref=f1e153] [cursor=pointer]: Nome completo
+                  - textbox "Nome completo" [ref=f1e155]:
+                    - /placeholder: Como consta no documento
+                - generic [ref=f1e156]:
+                  - generic [ref=f1e157] [cursor=pointer]: Passaporte
+                  - textbox "Passaporte" [ref=f1e159]:
+                    - /placeholder: Número do passaporte
+            - generic [ref=f1e160]:
+              - generic [ref=f1e162]:
+                - paragraph [ref=f1e163]: Passageiro 3
+                - paragraph [ref=f1e164]: Assento B1
+              - generic [ref=f1e165]:
+                - generic [ref=f1e166]:
+                  - generic [ref=f1e167] [cursor=pointer]: Nome completo
+                  - textbox "Nome completo" [ref=f1e169]:
+                    - /placeholder: Como consta no documento
+                - generic [ref=f1e170]:
+                  - generic [ref=f1e171] [cursor=pointer]: Passaporte
+                  - textbox "Passaporte" [ref=f1e173]:
+                    - /placeholder: Número do passaporte
+            - generic [ref=f1e174]:
+              - generic [ref=f1e176]:
+                - paragraph [ref=f1e177]: Passageiro 4
+                - paragraph [ref=f1e178]: Assento B2
+              - generic [ref=f1e179]:
+                - generic [ref=f1e180]:
+                  - generic [ref=f1e181] [cursor=pointer]: Nome completo
+                  - textbox "Nome completo" [ref=f1e183]:
+                    - /placeholder: Como consta no documento
+                - generic [ref=f1e184]:
+                  - generic [ref=f1e185] [cursor=pointer]: Passaporte
+                  - textbox "Passaporte" [ref=f1e187]:
+                    - /placeholder: Número do passaporte
+          - generic [ref=f1e188]:
+            - button "Voltar" [ref=f1e189] [cursor=pointer]
+            - button "Ir para pagamento" [ref=f1e190] [cursor=pointer]
+      - complementary [ref=f1e89]:
+        - generic [ref=f1e90]:
+          - generic [ref=f1e91]:
+            - img "Base Lunar Alpha" [ref=f1e92]
+            - generic [ref=f1e94]:
+              - paragraph [ref=f1e95]: LP-0127A · Starship
+              - paragraph [ref=f1e96]: Base Lunar Alpha
+          - generic [ref=f1e97]:
+            - generic [ref=f1e98]:
+              - term [ref=f1e99]: Ida
+              - definition [ref=f1e100]: 10 de jan. de 2027
+            - generic [ref=f1e101]:
+              - term [ref=f1e102]: Retorno
+              - definition [ref=f1e103]: 17 de jan. de 2027
+            - generic [ref=f1e104]:
+              - term [ref=f1e105]: Estadia
+              - definition [ref=f1e106]: 7 dias
+            - generic [ref=f1e107]:
+              - term [ref=f1e108]: Assentos
+              - definition [ref=f1e109]: A1 · A2 · B1 · B2
+            - generic [ref=f1e110]:
+              - term [ref=f1e111]: Valor unitário
+              - definition [ref=f1e112]: USD 1,000.00
+          - generic [ref=f1e113]:
+            - generic [ref=f1e114]: Total
+            - generic [ref=f1e115]: USD 4,000.00
+  - region "Notifications alt+T"

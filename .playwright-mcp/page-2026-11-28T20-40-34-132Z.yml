@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - status [ref=e144]: Carregando…
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Lunar Pass" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e8]:
+          - link "Missões" [ref=e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=e10] [cursor=pointer]:
+            - /url: /#bases
+    - generic [ref=e11]:
+      - img "Lua vista do espaço profundo" [ref=e12]
+      - generic [ref=e14]:
+        - paragraph [ref=e15]: Turismo espacial
+        - heading "Sua viagem para a Lua começa aqui." [level=1] [ref=e16]
+        - paragraph [ref=e17]: Sua próxima grande história começa na Lua. Viaje com a Lunar Pass e viva sete dias verdadeiramente inesquecíveis.
+        - generic [ref=e18]:
+          - group "Bases lunares" [ref=e20]:
+            - generic [ref=e22]:
+              - generic [ref=e23] [cursor=pointer]:
+                - checkbox "Base Lunar Alpha" [ref=e24]
+                - generic [ref=e26]: Base Lunar Alpha
+              - generic [ref=e27] [cursor=pointer]:
+                - checkbox "Base Lunar Orion" [ref=e28]
+                - generic [ref=e30]: Base Lunar Orion
+              - generic [ref=e31] [cursor=pointer]:
+                - checkbox "Base Lunar Aurora" [ref=e32]
+                - generic [ref=e34]: Base Lunar Aurora
+              - generic [ref=e35] [cursor=pointer]:
+                - checkbox "Base Lunar Selene" [ref=e36]
+                - generic [ref=e38]: Base Lunar Selene
+              - generic [ref=e39] [cursor=pointer]:
+                - checkbox "Base Lunar Artemis" [ref=e40]
+                - generic [ref=e42]: Base Lunar Artemis
+              - generic [ref=e43] [cursor=pointer]:
+                - checkbox "Base Lunar Titan" [ref=e44]
+                - generic [ref=e46]: Base Lunar Titan
+          - generic [ref=e48]:
+            - generic [ref=e49] [cursor=pointer]: Ordenar por
+            - combobox "Ordenar por" [ref=e50]:
+              - option "Missão mais próxima" [selected]
+              - option "Missão mais distante"
+          - button "Buscando…" [disabled] [ref=e145]
+        - generic [ref=e54]:
+          - generic [ref=e55]: · 6 bases lunares
+          - generic [ref=e56]: · Frota própria
+          - generic [ref=e57]: · 7 dias na Lua
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]: 384~
+        - generic [ref=e62]: km até a Lua
+      - generic [ref=e63]:
+        - generic [ref=e64]: 72h~
+        - generic [ref=e65]: de Viagem
+      - generic [ref=e66]:
+        - generic [ref=e67]: "6"
+        - generic [ref=e68]: bases lunares
+      - generic [ref=e69]:
+        - generic [ref=e70]: "4"
+        - generic [ref=e71]: assentos por foguete
+    - generic [ref=e72]:
+      - generic [ref=e74]:
+        - paragraph [ref=e75]: Bases lunares
+        - heading "Seis bases. Um mesmo horizonte." [level=2] [ref=e76]: Seis bases.Um mesmo horizonte.
+      - generic [ref=e77]:
+        - link [ref=e78] [cursor=pointer]:
+          - /url: /missions?base=alpha
+          - img "Base Lunar Alpha" [ref=e80]
+          - generic [ref=e82]:
+            - paragraph [ref=e83]: Mar da Tranquilidade
+            - heading "Base Lunar Alpha" [level=3] [ref=e84]
+            - generic [ref=e85]: Ver missões
+        - link [ref=e88] [cursor=pointer]:
+          - /url: /missions?base=orion
+          - img "Base Lunar Orion" [ref=e90]
+          - generic [ref=e92]:
+            - paragraph [ref=e93]: Cratera Copernicus
+            - heading "Base Lunar Orion" [level=3] [ref=e94]
+            - generic [ref=e95]: Ver missões
+        - link [ref=e98] [cursor=pointer]:
+          - /url: /missions?base=aurora
+          - img "Base Lunar Aurora" [ref=e100]
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Polo Sul Lunar
+            - heading "Base Lunar Aurora" [level=3] [ref=e104]
+            - generic [ref=e105]: Ver missões
+        - link [ref=e108] [cursor=pointer]:
+          - /url: /missions?base=selene
+          - img "Base Lunar Selene" [ref=e110]
+          - generic [ref=e112]:
+            - paragraph [ref=e113]: Vale Taurus-Littrow
+            - heading "Base Lunar Selene" [level=3] [ref=e114]
+            - generic [ref=e115]: Ver missões
+        - link [ref=e118] [cursor=pointer]:
+          - /url: /missions?base=artemis
+          - img "Base Lunar Artemis" [ref=e120]
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: Cratera Shackleton
+            - heading "Base Lunar Artemis" [level=3] [ref=e124]
+            - generic [ref=e125]: Ver missões
+        - link [ref=e128] [cursor=pointer]:
+          - /url: /missions?base=titan
+          - img "Base Lunar Titan" [ref=e130]
+          - generic [ref=e132]:
+            - paragraph [ref=e133]: Mar de Metano Lunar
+            - heading "Base Lunar Titan" [level=3] [ref=e134]
+            - generic [ref=e135]: Ver missões
+    - contentinfo [ref=e138]:
+      - generic [ref=e139]:
+        - generic [ref=e140]: © 2026 Lunar Pass · Turismo espacial
+        - generic [ref=e141]:
+          - generic [ref=e142]: Alcântara · Brasil
+          - generic [ref=e143]: Termos de Uso
+  - region "Notifications alt+T"

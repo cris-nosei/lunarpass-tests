@@ -1,0 +1,87 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - banner [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - link "Lunar Pass" [ref=f3e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=f3e8]:
+          - link "Missões" [ref=f3e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=f3e10] [cursor=pointer]:
+            - /url: /#bases
+    - heading "Reserva — Base Lunar Alpha" [level=1] [ref=f3e11]
+    - link "Voltar às missões" [ref=f3e13] [cursor=pointer]:
+      - /url: /missions
+    - generic [ref=f3e16]:
+      - main [ref=f3e17]:
+        - list [ref=f3e18]:
+          - listitem [ref=f3e20]:
+            - generic [ref=f3e21]: "1"
+            - generic [ref=f3e22]: Assentos
+          - listitem [ref=f3e23]:
+            - generic [ref=f3e24]: "2"
+            - generic [ref=f3e25]: Passageiros
+          - listitem [ref=f3e26]:
+            - generic [ref=f3e27]: "3"
+            - generic [ref=f3e28]: Pagamento
+          - listitem [ref=f3e29]:
+            - generic [ref=f3e30]: "4"
+            - generic [ref=f3e31]: Confirmação
+        - generic [ref=f3e32]:
+          - paragraph [ref=f3e33]: Etapa 01
+          - heading "Escolha seus assentos" [level=2] [ref=f3e34]
+          - paragraph [ref=f3e35]: Cada foguete leva no máximo 4 passageiros. Passe o mouse (ou foque) num assento para ver a vista e o preço.
+          - paragraph [ref=f3e36]: Nenhum assento selecionado.
+          - generic [ref=f3e37]:
+            - generic [ref=f3e39]:
+              - paragraph [ref=f3e40]: Frente · Viewport
+              - group "Mapa de assentos da cabine" [ref=f3e41]:
+                - generic [aria-hidden] [ref=f3e50]: A
+                - generic [aria-hidden] [ref=f3e51]: B
+                - button "Assento A1, Disponível, Vista para a Terra, USD 1,000.00" [ref=f3e53] [cursor=pointer]: A1
+                - button "Assento A2, Disponível, Vista para a Terra, USD 1,000.00" [ref=f3e56] [cursor=pointer]: A2
+                - button "Assento B1, Disponível, Vista para a Lua, USD 1,000.00" [ref=f3e59] [cursor=pointer]: B1
+                - button "Assento B2, Disponível, Vista para a Lua, USD 1,000.00" [ref=f3e62] [cursor=pointer]: B2
+              - paragraph [ref=f3e64]: Fundo · Airlock
+            - generic [ref=f3e65]:
+              - generic [ref=f3e66]:
+                - paragraph [ref=f3e67]: Legenda
+                - list [ref=f3e68]:
+                  - listitem [ref=f3e69]:
+                    - generic [ref=f3e71]: Disponível
+                  - listitem [ref=f3e72]:
+                    - generic [ref=f3e74]: Selecionado
+                  - listitem [ref=f3e75]:
+                    - generic [ref=f3e80]: Ocupado
+              - generic [ref=f3e81]:
+                - paragraph [ref=f3e82]: Assentos selecionados
+                - paragraph [ref=f3e83]: Nenhum assento escolhido
+                - paragraph [ref=f3e84]: 0 de 4
+          - button "Continuar" [disabled] [ref=f3e86]
+      - complementary [ref=f3e89]:
+        - generic [ref=f3e90]:
+          - generic [ref=f3e91]:
+            - img "Base Lunar Alpha" [ref=f3e92]
+            - generic [ref=f3e94]:
+              - paragraph [ref=f3e95]: LP-0127A · Starship
+              - paragraph [ref=f3e96]: Base Lunar Alpha
+          - generic [ref=f3e97]:
+            - generic [ref=f3e98]:
+              - term [ref=f3e99]: Ida
+              - definition [ref=f3e100]: 10 de jan. de 2027
+            - generic [ref=f3e101]:
+              - term [ref=f3e102]: Retorno
+              - definition [ref=f3e103]: 17 de jan. de 2027
+            - generic [ref=f3e104]:
+              - term [ref=f3e105]: Estadia
+              - definition [ref=f3e106]: 7 dias
+            - generic [ref=f3e107]:
+              - term [ref=f3e108]: Assentos
+              - definition [ref=f3e109]: —
+            - generic [ref=f3e110]:
+              - term [ref=f3e111]: Valor unitário
+              - definition [ref=f3e112]: USD 1,000.00
+          - generic [ref=f3e113]:
+            - generic [ref=f3e114]: Total
+            - generic [ref=f3e115]: USD 0.00
+  - region "Notifications alt+T"

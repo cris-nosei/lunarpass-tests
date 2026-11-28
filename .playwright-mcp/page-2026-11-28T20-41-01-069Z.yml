@@ -1,0 +1,63 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - link "Lunar Pass" [ref=f2e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=f2e8]:
+          - link "Missões" [ref=f2e9] [cursor=pointer]:
+            - /url: /missions
+          - link "Bases" [ref=f2e10] [cursor=pointer]:
+            - /url: /#bases
+    - heading "Reserva — Base Lunar Selene" [level=1] [ref=f2e11]
+    - link "Voltar às missões" [ref=f2e13] [cursor=pointer]:
+      - /url: /missions
+    - generic [ref=f2e16]:
+      - main [ref=f2e17]:
+        - list [ref=f2e18]:
+          - listitem [ref=f2e20]:
+            - generic [ref=f2e21]: "1"
+            - generic [ref=f2e22]: Assentos
+          - listitem [ref=f2e23]:
+            - generic [ref=f2e24]: "2"
+            - generic [ref=f2e25]: Passageiros
+          - listitem [ref=f2e26]:
+            - generic [ref=f2e27]: "3"
+            - generic [ref=f2e28]: Pagamento
+          - listitem [ref=f2e29]:
+            - generic [ref=f2e30]: "4"
+            - generic [ref=f2e31]: Confirmação
+        - generic [ref=f2e32]:
+          - paragraph [ref=f2e33]: Etapa 01
+          - heading "Missão esgotada" [level=2] [ref=f2e34]
+          - generic [ref=f2e35]:
+            - paragraph [ref=f2e36]: Todos os assentos desta missão já foram reservados. Explore outras janelas de lançamento para encontrar um lugar disponível.
+            - link "Ver outras missões" [ref=f2e37] [cursor=pointer]:
+              - /url: /missions
+      - complementary [ref=f2e40]:
+        - generic [ref=f2e41]:
+          - generic [ref=f2e42]:
+            - img "Base Lunar Selene" [ref=f2e43]
+            - generic [ref=f2e45]:
+              - paragraph [ref=f2e46]: LP-0729D · Starship
+              - paragraph [ref=f2e47]: Base Lunar Selene
+          - generic [ref=f2e48]:
+            - generic [ref=f2e49]:
+              - term [ref=f2e50]: Ida
+              - definition [ref=f2e51]: 10 de jul. de 2029
+            - generic [ref=f2e52]:
+              - term [ref=f2e53]: Retorno
+              - definition [ref=f2e54]: 17 de jul. de 2029
+            - generic [ref=f2e55]:
+              - term [ref=f2e56]: Estadia
+              - definition [ref=f2e57]: 7 dias
+            - generic [ref=f2e58]:
+              - term [ref=f2e59]: Assentos
+              - definition [ref=f2e60]: —
+            - generic [ref=f2e61]:
+              - term [ref=f2e62]: Valor unitário
+              - definition [ref=f2e63]: USD 1,000.00
+          - generic [ref=f2e64]:
+            - generic [ref=f2e65]: Total
+            - generic [ref=f2e66]: USD 0.00
+  - region "Notifications alt+T"
